@@ -1,0 +1,1541 @@
+.con2 {
+  width: 80%;
+  height: 100%;
+  margin: 0 auto;
+}
+
+.header-section h1 {
+  width: 500px;
+  cursor: pointer;
+  font-size: 40px;
+}
+
+.header-section h1 span {
+  color: #16a34a;
+}
+
+.header-section p {
+  width: 550px;
+  margin-top: 30px;
+  font-size: 20px;
+}
+.value {
+  width: 400px;
+  height: 40px;
+  border: 1px solid rgba(0, 0, 0, 0.173);
+  align-items: center;
+  display: flex;
+  border-radius: 5px;
+  margin-top: 30px;
+}
+.value-x1 {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.value-x1 input {
+  width: 400px;
+  height: 40px;
+  border: none;
+  font-size: 20px;
+  outline: none;
+  background-color: transparent;
+}
+.ikonka {
+  font-size: x-large;
+}
+
+.value-x2 button {
+  width: 100px;
+  height: 40px;
+  background-color: #16a34a;
+  border: none;
+  color: white;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 100px;
+}
+.header-section-img img {
+  width: 400px;
+  height: 400px;
+}
+.main-section-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.main-section-item h1 {
+  font-size: 40px;
+}
+.main-section-item button {
+  font-size: 20px;
+  cursor: pointer;
+  border: none;
+  background-color: transparent;
+  color: #16a34a;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  font-weight: bold;
+}
+.pages {
+  display: flex;
+  justify-content: space-between;
+}
+.pages-first {
+  width: 370px;
+  height: 200px;
+  background-color: rgba(175, 236, 236, 0.253);
+  margin-top: 30px;
+  border-radius: 15px;
+}
+
+.procent {
+  width: 60px;
+  height: 30px;
+  background-color: rgba(255, 68, 0, 0.74);
+  color: white;
+  text-align: center;
+  border-radius: 5px;
+  position: relative;
+  top: 10px;
+  left: 10px;
+}
+
+.word-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 15px;
+  padding: 15px;
+}
+.word {
+  line-height: 30px;
+}
+.word button {
+  background-color: transparent;
+  color: #16a34a;
+  border: none;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.img img {
+  width: 100px;
+  height: 100px;
+}
+.pages-second {
+  width: 370px;
+  height: 200px;
+  background-color: rgba(175, 236, 236, 0.253);
+  margin-top: 30px;
+  border-radius: 15px;
+}
+
+.procent2 {
+  width: 60px;
+  height: 30px;
+  background-color: rgba(255, 68, 0, 0.74);
+  color: white;
+  text-align: center;
+  border-radius: 5px;
+  position: relative;
+  top: 10px;
+  left: 10px;
+}
+
+.word-img2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 15px;
+  padding: 15px;
+}
+.word2 {
+  line-height: 30px;
+}
+.word2 button {
+  background-color: transparent;
+  color: #16a34a;
+  border: none;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.img2 img {
+  width: 100px;
+  height: 100px;
+}
+.pages-therd {
+  width: 370px;
+  height: 200px;
+  background-color: rgba(175, 236, 236, 0.253);
+  margin-top: 30px;
+  border-radius: 15px;
+}
+
+.procent3 {
+  width: 50px;
+  height: 30px;
+  background-color: rgba(255, 68, 0, 0.74);
+  color: white;
+  text-align: center;
+  border-radius: 5px;
+  position: relative;
+  top: 10px;
+  left: 10px;
+}
+
+.word-img3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 15px;
+  padding: 15px;
+}
+.word3 {
+  line-height: 30px;
+}
+.word3 button {
+  background-color: transparent;
+  color: #16a34a;
+  border: none;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.img3 img {
+  width: 100px;
+  height: 100px;
+}
+.pages-fourth {
+  width: 370px;
+  height: 200px;
+  background-color: rgba(175, 236, 236, 0.253);
+  margin-top: 30px;
+  border-radius: 15px;
+}
+
+.procent4 {
+  width: 50px;
+  height: 30px;
+  background-color: rgba(255, 68, 0, 0.74);
+  color: white;
+  text-align: center;
+  border-radius: 5px;
+  position: relative;
+  top: 10px;
+  left: 10px;
+}
+
+.word-img4 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding: 15px;
+}
+.word4 {
+  line-height: 30px;
+}
+.word4 button {
+  background-color: transparent;
+  color: #16a34a;
+  border: none;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.img4 img {
+  width: 150px;
+  height: 150px;
+}
+
+.main-section-2 {
+  margin-top: 100px;
+}
+.main-section-item-2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.main-section-item-2 h1 {
+  font-size: 40px;
+}
+.main-section-item-2 button {
+  font-size: 20px;
+  cursor: pointer;
+  border: none;
+  background-color: transparent;
+  color: #16a34a;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  font-weight: bold;
+}
+.pages-2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+
+.page-one {
+  width: 365px;
+  height: 100px;
+  padding: 5px;
+  border-radius: 10px;
+  box-shadow:
+    rgba(0, 0, 0, 0.05) 0px 6px 24px 0px,
+    rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+}
+.divs img {
+  width: 100px;
+  height: 100px;
+}
+.divs {
+  display: flex;
+  gap: 10px;
+}
+
+.elements {
+  line-height: 30px;
+}
+.elements span {
+  color: #16a34a;
+}
+.page-two {
+  width: 365px;
+  height: 100px;
+  padding: 5px;
+  border-radius: 10px;
+  box-shadow:
+    rgba(0, 0, 0, 0.05) 0px 6px 24px 0px,
+    rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+}
+.divs-2 img {
+  width: 100px;
+  height: 100px;
+}
+.divs-2 {
+  display: flex;
+  gap: 10px;
+}
+
+.elements-2 {
+  line-height: 30px;
+}
+.elements-2 span {
+  color: #16a34a;
+}
+.page-there {
+  width: 365px;
+  height: 100px;
+  padding: 5px;
+  border-radius: 10px;
+  box-shadow:
+    rgba(0, 0, 0, 0.05) 0px 6px 24px 0px,
+    rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+}
+.divs-3 img {
+  width: 100px;
+  height: 100px;
+}
+.divs-3 {
+  display: flex;
+  gap: 10px;
+}
+
+.elements-3 {
+  line-height: 30px;
+}
+.elements-3 span {
+  color: #16a34a;
+}
+.page-four {
+  width: 365px;
+  height: 100px;
+  padding: 5px;
+  border-radius: 10px;
+  box-shadow:
+    rgba(0, 0, 0, 0.05) 0px 6px 24px 0px,
+    rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+}
+.divs-4 img {
+  width: 100px;
+  height: 100px;
+}
+.divs-4 {
+  display: flex;
+  gap: 10px;
+}
+
+.elements-4 {
+  line-height: 30px;
+}
+.elements-4 span {
+  color: #16a34a;
+}
+
+.main-page {
+  width: 90%;
+  height: 100px;
+  margin-top: 100px;
+  display: flex;
+  padding: 20px;
+  justify-content: space-between;
+  background-color: #16a34a1b;
+  margin: 0 auto;
+  margin-top: 100px;
+  text-align: center;
+  border-radius: 20px;
+}
+
+.main-page-element {
+  display: flex;
+  gap: 1rem;
+}
+.iconka {
+  width: 50px;
+  height: 50px;
+  color: #16a34a;
+  font-size: 20px;
+}
+.main-page-element1 {
+  display: flex;
+  gap: 1rem;
+}
+.iconka1 {
+  width: 50px;
+  height: 50px;
+  color: #16a34a;
+  font-size: 20px;
+}
+.main-page-element2 {
+  display: flex;
+  gap: 1rem;
+}
+.iconka2 {
+  width: 50px;
+  height: 50px;
+  color: #16a34a;
+  font-size: 20px;
+}
+.main-page-element3 {
+  display: flex;
+  gap: 1rem;
+}
+.iconka3 {
+  width: 50px;
+  height: 50px;
+  color: #16a34a;
+  font-size: 20px;
+}
+
+.footer {
+  margin-top: 100px;
+}
+.footer-top {
+  width: 100%;
+  height: 250px;
+  border: 1px solid rgba(0, 0, 0, 0.199);
+  display: flex;
+  padding: 30px 20px;
+  justify-content: space-between;
+  border-radius: 20px;
+  margin: 0 auto;
+}
+.footer-top-elements-1 {
+  width: 250px;
+  height: 200px;
+  padding: 10px;
+}
+
+.cyber {
+  width: 60px;
+  height: 60px;
+  background-color: #7abe93;
+  display: block;
+  font-size: 50px;
+  border-radius: 10px;
+  padding: 5px;
+  margin: 0 auto;
+  color: white;
+}
+.footer-top-elements-1 h2 {
+  margin-top: 20px;
+}
+.footer-top-elements-1 p {
+  width: 100px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.footer-top-elements-2 {
+  width: 250px;
+  height: 200px;
+  padding: 10px;
+}
+
+.taymer {
+  width: 60px;
+  height: 60px;
+  background-color: #7abe93;
+  display: block;
+  font-size: 50px;
+  border-radius: 10px;
+  padding: 5px;
+  margin: 0 auto;
+  color: white;
+}
+.footer-top-elements-2 h2 {
+  margin-top: 20px;
+  text-align: center;
+}
+.footer-top-elements-2 p {
+  width: 115px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.footer-top-elements-1 {
+  width: 250px;
+  height: 200px;
+  padding: 10px;
+}
+
+.cloud {
+  width: 60px;
+  height: 60px;
+  background-color: #7abe93;
+  display: block;
+  font-size: 50px;
+  border-radius: 10px;
+  padding: 5px;
+  margin: 0 auto;
+  color: white;
+  margin-top: 10px;
+}
+.footer-top-elements-3 h2 {
+  margin-top: 20px;
+}
+.footer-top-elements-3 p {
+  width: 150px;
+  margin: 0 auto;
+  margin-top: 20px;
+  text-align: center;
+}
+.footer-top-elements-1 {
+  width: 250px;
+  height: 200px;
+  padding: 10px;
+}
+
+.headfone {
+  width: 60px;
+  height: 60px;
+  background-color: #7abe93;
+  display: block;
+  font-size: 50px;
+  border-radius: 10px;
+  padding: 5px;
+  margin: 0 auto;
+  color: white;
+  margin-top: 10px;
+}
+.footer-top-elements-4 h2 {
+  width: 300px;
+  text-align: center;
+  margin-top: 20px;
+}
+.footer-top-elements-4 p {
+  width: 150px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.footer-top-elements-1 {
+  width: 250px;
+  height: 200px;
+  padding: 10px;
+}
+
+.phone {
+  width: 60px;
+  height: 60px;
+  background-color: #7abe93;
+  display: block;
+  font-size: 50px;
+  border-radius: 10px;
+  padding: 5px;
+  margin: 0 auto;
+  color: white;
+  margin-top: 10px;
+}
+.footer-top-elements-5 h2 {
+  width: 300px;
+  text-align: center;
+  margin-top: 20px;
+}
+.footer-top-elements-5 p {
+  width: 170px;
+  margin: 0 auto;
+  margin-top: 20px;
+  text-align: center;
+}
+
+@media screen and (max-width: 1440px) {
+  .con2 {
+    width: 95%;
+  }
+
+  /* Hero Section */
+
+  .main {
+    gap: 40px;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .header-section {
+    flex: 1;
+  }
+
+  .header-section h1 {
+    width: 100%;
+    max-width: 520px;
+    font-size: 38px;
+    line-height: 55px;
+  }
+
+  .header-section p {
+    width: 100%;
+    max-width: 520px;
+    font-size: 18px;
+  }
+
+  .header-section-img {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .header-section-img img {
+    width: 380px;
+    height: auto;
+  }
+
+  /* Search */
+
+  .value {
+    width: 100%;
+    max-width: 450px;
+  }
+
+  .value-x1 {
+    width: 100%;
+  }
+
+  .value-x1 input {
+    width: 100%;
+  }
+
+  /* Banner Cards */
+
+  .pages {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+  }
+
+  .pages-first,
+  .pages-second,
+  .pages-therd,
+  .pages-fourth {
+    width: 100%;
+    height: 210px;
+    margin-top: 0;
+  }
+
+  /* Popular Medicines */
+
+  .pages-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .page-one,
+  .page-two,
+  .page-there,
+  .page-four {
+    width: 100%;
+  }
+
+  /* Statistics */
+
+  .main-page {
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 30px;
+  }
+
+  .main-page-element,
+  .main-page-element1,
+  .main-page-element2,
+  .main-page-element3 {
+    justify-content: center;
+  }
+
+  /* Footer */
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    height: auto;
+    padding: 30px;
+  }
+
+  .footer-top-elements-1,
+  .footer-top-elements-2,
+  .footer-top-elements-3,
+  .footer-top-elements-4,
+  .footer-top-elements-5 {
+    width: 100%;
+    height: auto;
+    text-align: center;
+  }
+
+  .footer-top-elements-4 h2,
+  .footer-top-elements-5 h2 {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   1200px Responsive
+========================================== */
+
+@media screen and (max-width: 1200px) {
+  .con2 {
+    width: 95%;
+  }
+
+  /* Hero */
+
+  .main {
+    gap: 30px;
+    align-items: center;
+  }
+
+  .header-section {
+    flex: 1;
+  }
+
+  .header-section h1 {
+    width: 100%;
+    font-size: 34px;
+    line-height: 48px;
+  }
+
+  .header-section p {
+    width: 100%;
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  .header-section-img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+
+  .header-section-img img {
+    width: 340px;
+    height: auto;
+  }
+
+  /* Search */
+
+  .value {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .value-x1 {
+    width: 100%;
+  }
+
+  .value-x1 input {
+    width: 100%;
+    font-size: 18px;
+  }
+
+  /* Section Titles */
+
+  .main-section-item,
+  .main-section-item-2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .main-section-item h1,
+  .main-section-item-2 h1 {
+    font-size: 34px;
+  }
+
+  /* Banner Cards */
+
+  .pages {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .pages-first,
+  .pages-second,
+  .pages-therd,
+  .pages-fourth {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    margin-top: 0;
+  }
+
+  .word-img,
+  .word-img2,
+  .word-img3,
+  .word-img4 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+  }
+
+  .img img,
+  .img2 img,
+  .img3 img {
+    width: 90px;
+  }
+
+  .img4 img {
+    width: 130px;
+  }
+
+  /* Popular Medicines */
+
+  .pages-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .page-one,
+  .page-two,
+  .page-there,
+  .page-four {
+    width: 100%;
+    height: auto;
+  }
+
+  .divs,
+  .divs-2,
+  .divs-3,
+  .divs-4 {
+    align-items: center;
+    gap: 15px;
+  }
+
+  /* Statistics */
+
+  .main-page {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    height: auto;
+    padding: 30px;
+  }
+
+  .main-page-element,
+  .main-page-element1,
+  .main-page-element2,
+  .main-page-element3 {
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* Footer */
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    height: auto;
+    padding: 25px;
+  }
+
+  .footer-top-elements-1,
+  .footer-top-elements-2,
+  .footer-top-elements-3,
+  .footer-top-elements-4,
+  .footer-top-elements-5 {
+    width: 100%;
+    height: auto;
+    text-align: center;
+  }
+
+  .footer-top-elements-4 h2,
+  .footer-top-elements-5 h2 {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   1024px Responsive
+========================================== */
+
+@media screen and (max-width: 1024px) {
+  .con2 {
+    width: 95%;
+  }
+
+  /* ================= Hero ================= */
+
+  .main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 70px;
+  }
+
+  .header-section {
+    flex: 1;
+  }
+
+  .header-section h1 {
+    width: 100%;
+    font-size: 30px;
+    line-height: 42px;
+  }
+
+  .header-section p {
+    width: 100%;
+    font-size: 17px;
+    line-height: 26px;
+    margin-top: 20px;
+  }
+
+  .header-section-img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+
+  .header-section-img img {
+    width: 300px;
+    height: auto;
+  }
+
+  /* ================= Search ================= */
+
+  .value {
+    width: 100%;
+    max-width: 400px;
+    height: 45px;
+  }
+
+  .value-x1 {
+    width: 100%;
+  }
+
+  .value-x1 input {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .value-x2 button {
+    width: 95px;
+    height: 45px;
+  }
+
+  /* ================= Section Title ================= */
+
+  .main-section-item,
+  .main-section-item-2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .main-section-item h1,
+  .main-section-item-2 h1 {
+    font-size: 30px;
+  }
+
+  .main-section-item button,
+  .main-section-item-2 button {
+    font-size: 17px;
+    gap: 10px;
+  }
+
+  /* ================= Banner ================= */
+
+  .pages {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .pages-first,
+  .pages-second,
+  .pages-therd,
+  .pages-fourth {
+    width: 100%;
+    height: auto;
+    padding: 18px;
+  }
+
+  .word-img,
+  .word-img2,
+  .word-img3,
+  .word-img4 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .word h2,
+  .word2 h2,
+  .word3 h2,
+  .word4 h2 {
+    font-size: 22px;
+  }
+
+  .word p,
+  .word2 p,
+  .word3 p,
+  .word4 p {
+    font-size: 15px;
+  }
+
+  .img img,
+  .img2 img,
+  .img3 img {
+    width: 90px;
+  }
+
+  .img4 img {
+    width: 120px;
+  }
+
+  /* ================= Popular Products ================= */
+
+  .pages-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .page-one,
+  .page-two,
+  .page-there,
+  .page-four {
+    width: 100%;
+    height: auto;
+  }
+
+  .divs,
+  .divs-2,
+  .divs-3,
+  .divs-4 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .divs img,
+  .divs-2 img,
+  .divs-3 img,
+  .divs-4 img {
+    width: 90px;
+    height: auto;
+  }
+
+  /* ================= Statistics ================= */
+
+  .main-page {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    height: auto;
+    padding: 25px;
+  }
+
+  .main-page-element,
+  .main-page-element1,
+  .main-page-element2,
+  .main-page-element3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+  }
+
+  /* ================= Footer ================= */
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    height: auto;
+    padding: 25px;
+  }
+
+  .footer-top-elements-1,
+  .footer-top-elements-2,
+  .footer-top-elements-3,
+  .footer-top-elements-4,
+  .footer-top-elements-5 {
+    width: 100%;
+    height: auto;
+    text-align: center;
+  }
+
+  .footer-top-elements-4 h2,
+  .footer-top-elements-5 h2 {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   768px Responsive
+========================================== */
+
+@media screen and (max-width: 768px) {
+  .con2 {
+    width: 95%;
+  }
+
+  /* ================= Hero ================= */
+
+  .main {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+    margin-top: 50px;
+  }
+
+  .header-section {
+    width: 100%;
+  }
+
+  .header-section h1 {
+    width: 100%;
+    font-size: 32px;
+    line-height: 45px;
+  }
+
+  .header-section p {
+    width: 100%;
+    font-size: 17px;
+    line-height: 28px;
+    margin-top: 20px;
+  }
+
+  .header-section-img img {
+    width: 280px;
+    height: auto;
+  }
+
+  /* ================= Search ================= */
+
+  .value {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: none;
+  }
+
+  .value-x1 {
+    width: 100%;
+    height: 50px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 0 15px;
+  }
+
+  .value-x1 input {
+    width: 100%;
+    height: 100%;
+    font-size: 16px;
+  }
+
+  .value-x2 {
+    width: 100%;
+  }
+
+  .value-x2 button {
+    width: 100%;
+    height: 50px;
+    border-radius: 8px;
+  }
+
+  /* ================= Titles ================= */
+
+  .main-section-item,
+  .main-section-item-2 {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .main-section-item h1,
+  .main-section-item-2 h1 {
+    font-size: 30px;
+  }
+
+  /* ================= Banner ================= */
+
+  .pages {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .pages-first,
+  .pages-second,
+  .pages-therd,
+  .pages-fourth {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .word-img,
+  .word-img2,
+  .word-img3,
+  .word-img4 {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .img img,
+  .img2 img,
+  .img3 img,
+  .img4 img {
+    width: 130px;
+    height: auto;
+  }
+
+  /* ================= Popular Products ================= */
+
+  .pages-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .page-one,
+  .page-two,
+  .page-there,
+  .page-four {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .divs,
+  .divs-2,
+  .divs-3,
+  .divs-4 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .divs img,
+  .divs-2 img,
+  .divs-3 img,
+  .divs-4 img {
+    width: 120px;
+    height: auto;
+  }
+
+  /* ================= Statistics ================= */
+
+  .main-page {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    width: 100%;
+    height: auto;
+    padding: 25px;
+  }
+
+  .main-page-element,
+  .main-page-element1,
+  .main-page-element2,
+  .main-page-element3 {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  /* ================= Footer ================= */
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+    height: auto;
+  }
+
+  .footer-top-elements-1,
+  .footer-top-elements-2,
+  .footer-top-elements-3,
+  .footer-top-elements-4,
+  .footer-top-elements-5 {
+    width: 100%;
+    height: auto;
+    text-align: center;
+  }
+
+  .footer-top-elements-4 h2,
+  .footer-top-elements-5 h2 {
+    width: 100%;
+  }
+
+  .footer-top-elements-1 p,
+  .footer-top-elements-2 p,
+  .footer-top-elements-3 p,
+  .footer-top-elements-4 p,
+  .footer-top-elements-5 p {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   425px Responsive
+========================================== */
+
+@media screen and (max-width: 425px) {
+  .con2 {
+    width: 95%;
+  }
+
+  /* ================= Hero ================= */
+
+  .main {
+    margin-top: 35px;
+    gap: 30px;
+  }
+
+  .header-section h1 {
+    font-size: 26px;
+    line-height: 38px;
+  }
+
+  .header-section p {
+    font-size: 15px;
+    line-height: 24px;
+    margin-top: 15px;
+  }
+
+  .header-section-img img {
+    width: 220px;
+    height: auto;
+  }
+
+  /* ================= Search ================= */
+
+  .value {
+    gap: 12px;
+  }
+
+  .value-x1 {
+    height: 45px;
+    padding: 0 12px;
+  }
+
+  .value-x1 input {
+    font-size: 15px;
+  }
+
+  .value-x2 button {
+    width: 100%;
+    height: 45px;
+    font-size: 15px;
+  }
+
+  /* ================= Titles ================= */
+
+  .main-section-item h1,
+  .main-section-item-2 h1 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .main-section-item button,
+  .main-section-item-2 button {
+    font-size: 15px;
+    gap: 8px;
+  }
+
+  /* ================= Banner ================= */
+
+  .pages-first,
+  .pages-second,
+  .pages-therd,
+  .pages-fourth {
+    padding: 15px;
+  }
+
+  .word h2,
+  .word2 h2,
+  .word3 h2,
+  .word4 h2 {
+    font-size: 20px;
+  }
+
+  .word p,
+  .word2 p,
+  .word3 p,
+  .word4 p {
+    font-size: 14px;
+  }
+
+  .word button,
+  .word2 button,
+  .word3 button {
+    font-size: 16px;
+  }
+
+  .img img,
+  .img2 img,
+  .img3 img,
+  .img4 img {
+    width: 100px;
+    height: auto;
+  }
+
+  /* ================= Popular Products ================= */
+
+  .page-one,
+  .page-two,
+  .page-there,
+  .page-four {
+    padding: 15px;
+  }
+
+  .divs img,
+  .divs-2 img,
+  .divs-3 img,
+  .divs-4 img {
+    width: 90px;
+    height: auto;
+  }
+
+  .elements h2,
+  .elements-2 h2,
+  .elements-3 h2,
+  .elements-4 h2 {
+    font-size: 18px;
+  }
+
+  .elements p,
+  .elements-2 p,
+  .elements-3 p,
+  .elements-4 p {
+    font-size: 14px;
+  }
+
+  /* ================= Statistics ================= */
+
+  .main-page {
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .iconka,
+  .iconka3 {
+    width: 40px;
+    height: 40px;
+  }
+
+  .hundred h2,
+  .hundred1 h2 {
+    font-size: 22px;
+  }
+
+  .hundred p,
+  .hundred1 p {
+    font-size: 14px;
+  }
+
+  /* ================= Footer ================= */
+
+  .footer {
+    margin-top: 60px;
+  }
+
+  .footer-top {
+    padding: 15px;
+    gap: 20px;
+  }
+
+  .cyber,
+  .taymer,
+  .cloud,
+  .headfone,
+  .phone {
+    width: 50px;
+    height: 50px;
+    font-size: 34px;
+  }
+
+  .footer-top h2 {
+    font-size: 18px;
+  }
+
+  .footer-top p {
+    width: 100%;
+    font-size: 14px;
+    line-height: 22px;
+  }
+}
+
+/* Aksiyalar bo‘limidagi React Router linki original tugma ko‘rinishini saqlaydi. */
+.home-promotion-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: inherit;
+  text-decoration: none;
+}

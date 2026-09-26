@@ -1,0 +1,2720 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.support-help-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #f8fafc;
+    padding: 28px 0 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111827;
+}
+
+.support-help-container {
+    width: 95%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* =========================
+   BREADCRUMB
+========================= */
+.support-help-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.support-help-breadcrumb svg {
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+/* =========================
+   HERO
+========================= */
+.support-help-hero {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.support-help-hero-left h1 {
+    font-size: 58px;
+    line-height: 1.08;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.support-help-hero-left h1 span {
+    color: #16a34a;
+}
+
+.support-help-hero-left p {
+    margin-top: 18px;
+    max-width: 760px;
+    color: #64748b;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.support-help-search {
+    margin-top: 28px;
+    width: 100%;
+    max-width: 760px;
+    height: 64px;
+    background: #fff;
+    border: 1px solid #e7edf3;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0 22px;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.05);
+}
+
+.support-help-search-icon {
+    color: #94a3b8;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.support-help-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    color: #111827;
+}
+
+.support-help-search input::placeholder {
+    color: #94a3b8;
+}
+
+/* Hero illustration */
+.support-help-hero-right {
+    display: flex;
+    justify-content: center;
+}
+
+.support-hero-illustration {
+    position: relative;
+    width: 430px;
+    height: 290px;
+}
+
+.support-hero-circle {
+    position: absolute;
+    right: 35px;
+    top: 8px;
+    width: 330px;
+    height: 210px;
+    background: radial-gradient(circle at center,
+            #ecfdf5 0%,
+            #e6f7ee 65%,
+            transparent 100%);
+    border-radius: 50%;
+}
+
+.support-hero-bubble {
+    position: absolute;
+    top: 6px;
+    left: 42px;
+    width: 118px;
+    height: 118px;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 64px;
+    font-weight: 800;
+    color: #16a34a;
+}
+
+.support-hero-headset {
+    position: absolute;
+    top: 20px;
+    left: 170px;
+    width: 140px;
+    height: 170px;
+    border: 10px solid #111827;
+    border-bottom: none;
+    border-radius: 100px 100px 0 0;
+}
+
+.support-hero-headset::before,
+.support-hero-headset::after {
+    content: '';
+    position: absolute;
+    top: 58px;
+    width: 42px;
+    height: 78px;
+    background: linear-gradient(180deg, #16a34a, #166534);
+    border-radius: 30px;
+    box-shadow: inset 0 0 0 8px #1f2937;
+}
+
+.support-hero-headset::before {
+    left: -22px;
+}
+
+.support-hero-headset::after {
+    right: -22px;
+}
+
+.support-hero-pill-bottle {
+    position: absolute;
+    right: 0;
+    top: 42px;
+    width: 110px;
+    height: 152px;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    border-radius: 24px;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.support-hero-pill-bottle::before {
+    content: '';
+    position: absolute;
+    top: -16px;
+    left: 20px;
+    width: 70px;
+    height: 28px;
+    background: #f3f4f6;
+    border-radius: 12px;
+}
+
+.support-hero-pill-bottle::after {
+    content: '+';
+    position: absolute;
+    top: 42px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #16a34a;
+    font-size: 72px;
+    font-weight: 800;
+}
+
+.support-hero-cross {
+    position: absolute;
+    left: 116px;
+    bottom: 38px;
+    width: 44px;
+    height: 110px;
+    background: #16a34a;
+    border-radius: 12px;
+}
+
+.support-hero-cross::before {
+    content: '';
+    position: absolute;
+    top: 33px;
+    left: -33px;
+    width: 110px;
+    height: 44px;
+    background: #16a34a;
+    border-radius: 12px;
+}
+
+.support-hero-pills {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.support-hero-pills span {
+    display: block;
+    width: 38px;
+    height: 18px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #22c55e 50%, #ffffff 50%);
+    box-shadow: 0 8px 18px rgba(15, 23, 42, 0.08);
+}
+
+.support-hero-pills span:last-child {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #fff;
+}
+
+/* =========================
+   COMMON SECTION TOP
+========================= */
+.support-help-section {
+    margin-top: 28px;
+}
+
+.support-section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.support-section-top h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #111827;
+}
+
+.support-section-link,
+.support-card-link {
+    border: none;
+    background: transparent;
+    color: #16a34a;
+    font-size: 15px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+/* =========================
+   QUICK HELP CARDS
+========================= */
+.support-quick-help-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 18px;
+}
+
+.support-quick-card {
+    background: #fff;
+    border: 1px solid #eaf0f5;
+    border-radius: 24px;
+    padding: 28px 22px;
+    text-align: center;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.04);
+    transition: 0.3s ease;
+}
+
+.support-quick-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 38px rgba(15, 23, 42, 0.08);
+}
+
+.support-quick-card-icon {
+    width: 78px;
+    height: 78px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: #f0fdf4;
+    color: #16a34a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+}
+
+.support-quick-card h3 {
+    font-size: 22px;
+    line-height: 1.35;
+    font-weight: 800;
+    color: #111827;
+}
+
+.support-quick-card p {
+    margin-top: 12px;
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* =========================
+   BOTTOM GRID
+========================= */
+.support-help-bottom-grid {
+    margin-top: 18px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.95fr 0.75fr;
+    gap: 18px;
+}
+
+.support-help-card {
+    
+    background: #fff;
+    border: 1px solid #eaf0f5;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.04);
+}
+
+.support-help-card h3 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #111827;
+}
+
+.support-right-side-column {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* =========================
+   FAQ
+========================= */
+.support-faq-list {
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.support-faq-item {
+    min-height: 64px;
+    border: 1px solid #edf1f5;
+    border-radius: 16px;
+    padding: 0 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    color: #334155;
+    font-size: 15px;
+    font-weight: 600;
+    background: #fff;
+}
+
+.support-faq-item svg {
+    color: #94a3b8;
+    flex-shrink: 0;
+}
+
+.support-faq-card .support-card-link {
+    margin-top: 18px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+.support-contact-subtitle {
+    margin-top: 10px;
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.support-contact-list {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.support-contact-item {
+    border: 1px solid #edf1f5;
+    border-radius: 18px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.support-contact-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.support-contact-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: #f0fdf4;
+    color: #16a34a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.support-contact-icon.whatsapp {
+    color: #22c55e;
+}
+
+.support-contact-left h4 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.support-contact-left span {
+    display: block;
+    margin-top: 6px;
+    color: #64748b;
+    font-size: 15px;
+}
+
+.support-contact-item p {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.support-message-btn {
+    width: 100%;
+    height: 56px;
+    border: none;
+    border-radius: 16px;
+    background: #16a34a;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    margin-top: 18px;
+}
+
+/* =========================
+   GUIDES
+========================= */
+.support-guide-list {
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.support-guide-item {
+    min-height: 62px;
+    border: 1px solid #edf1f5;
+    border-radius: 16px;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    color: #334155;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.support-guide-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.support-guide-left svg {
+    color: #94a3b8;
+    font-size: 18px;
+}
+
+.support-guide-card .card-link {
+    margin-top: 18px;
+}
+
+/* =========================
+   SOCIAL
+========================= */
+.support-social-card h3 {
+    font-size: 24px;
+}
+
+.support-social-icons {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.support-social-icons a {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #f8fafc;
+    border: 1px solid #e5eaf0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #16a34a;
+    font-size: 22px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.support-social-icons a:hover {
+    background: #16a34a;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 1440px) {
+    .support-help-container {
+        width: 94%;
+        max-width: 1280px;
+    }
+
+    /* HERO */
+    .support-help-hero {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 24px;
+        align-items: center;
+    }
+
+    .support-help-hero-left h1 {
+        font-size: 50px;
+        line-height: 1.12;
+        max-width: 720px;
+    }
+
+    .support-help-hero-left p {
+        max-width: 700px;
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    .support-help-search {
+        max-width: 700px;
+        height: 60px;
+        padding: 0 20px;
+        border-radius: 16px;
+    }
+
+    .support-help-search input {
+        font-size: 15px;
+    }
+
+    /* HERO RIGHT ILLUSTRATION */
+    .support-hero-illustration {
+        width: 390px;
+        height: 270px;
+    }
+
+    .support-hero-circle {
+        width: 300px;
+        height: 195px;
+        right: 28px;
+        top: 12px;
+    }
+
+    .support-hero-bubble {
+        width: 104px;
+        height: 104px;
+        top: 10px;
+        left: 34px;
+        font-size: 54px;
+    }
+
+    .support-hero-headset {
+        top: 24px;
+        left: 156px;
+        width: 128px;
+        height: 154px;
+        border-width: 9px;
+    }
+
+    .support-hero-headset::before,
+    .support-hero-headset::after {
+        top: 54px;
+        width: 38px;
+        height: 72px;
+    }
+
+    .support-hero-headset::before {
+        left: -20px;
+    }
+
+    .support-hero-headset::after {
+        right: -20px;
+    }
+
+    .support-hero-pill-bottle {
+        width: 98px;
+        height: 138px;
+        right: 0;
+        top: 48px;
+        border-radius: 22px;
+    }
+
+    .support-hero-pill-bottle::before {
+        width: 64px;
+        height: 24px;
+        left: 17px;
+        top: -14px;
+    }
+
+    .support-hero-pill-bottle::after {
+        top: 38px;
+        font-size: 62px;
+    }
+
+    .support-hero-cross {
+        left: 108px;
+        bottom: 34px;
+        width: 40px;
+        height: 96px;
+    }
+
+    .support-hero-cross::before {
+        top: 28px;
+        left: -28px;
+        width: 96px;
+        height: 40px;
+    }
+
+    .support-hero-pills {
+        right: 18px;
+        bottom: 18px;
+    }
+
+    .support-hero-pills span {
+        width: 34px;
+        height: 16px;
+    }
+
+    .support-hero-pills span:last-child {
+        width: 20px;
+        height: 20px;
+    }
+
+    /* SECTION */
+    .support-section-top h2 {
+        font-size: 28px;
+    }
+
+    .support-section-link,
+    .support-card-link {
+        font-size: 14px;
+    }
+
+    /* QUICK HELP */
+    .support-quick-help-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+    }
+
+    .support-quick-card {
+        padding: 24px 18px;
+        border-radius: 22px;
+    }
+
+    .support-quick-card-icon {
+        width: 70px;
+        height: 70px;
+        margin-bottom: 16px;
+        font-size: 30px;
+    }
+
+    .support-quick-card h3 {
+        font-size: 19px;
+        line-height: 1.35;
+    }
+
+    .support-quick-card p {
+        margin-top: 10px;
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    /* BOTTOM GRID */
+    .support-help-bottom-grid {
+        grid-template-columns: 1.05fr 0.95fr 0.8fr;
+        gap: 16px;
+    }
+
+    .support-help-card {
+        padding: 22px;
+        border-radius: 22px;
+    }
+
+    .support-help-card h3 {
+        font-size: 24px;
+        line-height: 1.3;
+    }
+
+    .support-right-side-column {
+        gap: 16px;
+    }
+
+    /* FAQ */
+    .support-faq-list {
+        gap: 10px;
+    }
+
+    .support-faq-item {
+        min-height: 58px;
+        padding: 0 16px;
+        font-size: 14px;
+    }
+
+    /* CONTACT */
+    .support-contact-subtitle {
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    .support-contact-list {
+        gap: 12px;
+    }
+
+    .support-contact-item {
+        padding: 16px;
+        gap: 14px;
+    }
+
+    .support-contact-left {
+        gap: 12px;
+    }
+
+    .support-contact-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+    }
+
+    .support-contact-left h4 {
+        font-size: 16px;
+    }
+
+    .contact-left span {
+        margin-top: 4px;
+        font-size: 14px;
+    }
+
+    .support-contact-item p {
+        font-size: 13px;
+    }
+
+    .support-message-btn {
+        height: 52px;
+        font-size: 15px;
+    }
+
+    /* GUIDES */
+    .support-guide-list {
+        gap: 10px;
+    }
+
+    .support-guide-item {
+        min-height: 58px;
+        padding: 0 14px;
+        font-size: 14px;
+    }
+
+    .support-guide-left {
+        gap: 10px;
+    }
+
+    .support-guide-left svg {
+        font-size: 17px;
+    }
+
+    /* SOCIAL */
+    .support-social-card h3 {
+        font-size: 22px;
+    }
+
+    .support-social-icons {
+        margin-top: 18px;
+        gap: 10px;
+    }
+
+    .support-social-icons a {
+        width: 46px;
+        height: 46px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .support-help-container {
+        width: 94%;
+        max-width: 1120px;
+    }
+
+    /* =========================
+     HERO
+  ========================= */
+    .support-help-hero {
+        grid-template-columns: 1fr 0.9fr;
+        gap: 22px;
+        align-items: center;
+    }
+
+    .support-help-hero-left h1 {
+        font-size: 42px;
+        line-height: 1.14;
+        max-width: 620px;
+    }
+
+    .support-help-hero-left p {
+        max-width: 620px;
+        font-size: 16px;
+        line-height: 1.65;
+        margin-top: 14px;
+    }
+
+    .support-help-search {
+        max-width: 620px;
+        height: 56px;
+        margin-top: 22px;
+        padding: 0 18px;
+        border-radius: 16px;
+    }
+
+    .support-help-search-icon {
+        font-size: 20px;
+    }
+
+    .support-help-search input {
+        font-size: 15px;
+    }
+
+    /* hero illustration */
+    .support-hero-illustration {
+        width: 340px;
+        height: 240px;
+    }
+
+    .support-hero-circle {
+        width: 265px;
+        height: 175px;
+        right: 18px;
+        top: 12px;
+    }
+
+    .support-hero-bubble {
+        width: 92px;
+        height: 92px;
+        top: 10px;
+        left: 24px;
+        font-size: 48px;
+    }
+
+    .support-hero-headset {
+        top: 24px;
+        left: 132px;
+        width: 114px;
+        height: 138px;
+        border-width: 8px;
+    }
+
+    .support-hero-headset::before,
+    .support-hero-headset::after {
+        top: 48px;
+        width: 34px;
+        height: 66px;
+    }
+
+    .support-hero-headset::before {
+        left: -18px;
+    }
+
+    .hero-headset::after {
+        right: -18px;
+    }
+
+    .support-hero-pill-bottle {
+        width: 86px;
+        height: 124px;
+        right: 0;
+        top: 44px;
+        border-radius: 20px;
+    }
+
+    .support-hero-pill-bottle::before {
+        width: 56px;
+        height: 22px;
+        left: 15px;
+        top: -12px;
+    }
+
+    .support-hero-pill-bottle::after {
+        top: 34px;
+        font-size: 54px;
+    }
+
+    .support-hero-cross {
+        left: 92px;
+        bottom: 28px;
+        width: 34px;
+        height: 84px;
+    }
+
+    .support-hero-cross::before {
+        top: 24px;
+        left: -24px;
+        width: 84px;
+        height: 34px;
+    }
+
+    .support-hero-pills {
+        right: 14px;
+        bottom: 14px;
+        gap: 8px;
+    }
+
+    .support-hero-pills span {
+        width: 30px;
+        height: 14px;
+    }
+
+    .support-hero-pills span:last-child {
+        width: 18px;
+        height: 18px;
+    }
+
+    /* =========================
+     SECTION TITLES
+  ========================= */
+    .support-help-section {
+        margin-top: 24px;
+    }
+
+    .support-section-top {
+        margin-bottom: 16px;
+    }
+
+    .support-section-top h2 {
+        font-size: 26px;
+    }
+
+    .support-section-link,
+    .support-card-link {
+        font-size: 14px;
+    }
+
+    /* =========================
+     QUICK HELP
+  ========================= */
+    .support-quick-help-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+    }
+
+    .support-quick-card {
+        padding: 22px 16px;
+        border-radius: 20px;
+    }
+
+    .support-quick-card-icon {
+        width: 64px;
+        height: 64px;
+        font-size: 28px;
+        margin-bottom: 14px;
+    }
+
+    .support-quick-card h3 {
+        font-size: 17px;
+        line-height: 1.35;
+    }
+
+    .support-quick-card p {
+        margin-top: 10px;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    /* =========================
+     BOTTOM GRID
+  ========================= */
+    .support-help-bottom-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+
+    .support-faq-card {
+        grid-column: 1 / 2;
+    }
+
+    .support-contact-card {
+        grid-column: 2 / 3;
+    }
+
+    .support-right-side-column {
+        grid-column: 1 / 3;
+        display: grid;
+        grid-template-columns: 1fr 0.9fr;
+        gap: 16px;
+    }
+
+    .support-help-card {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .support-help-card h3 {
+        font-size: 22px;
+        line-height: 1.3;
+    }
+
+    /* =========================
+     FAQ
+  ========================= */
+    .support-faq-list {
+        margin-top: 16px;
+        gap: 10px;
+    }
+
+    .support-faq-item {
+        min-height: 56px;
+        padding: 0 14px;
+        font-size: 14px;
+        border-radius: 14px;
+    }
+
+    .support-faq-item span {
+        line-height: 1.45;
+    }
+
+    /* =========================
+     CONTACT
+  ========================= */
+    .support-contact-subtitle {
+        margin-top: 8px;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .support-contact-list {
+        margin-top: 18px;
+        gap: 12px;
+    }
+
+    .support-contact-item {
+        padding: 14px;
+        gap: 12px;
+        border-radius: 16px;
+        align-items: flex-start;
+    }
+
+    .support-contact-left {
+        gap: 12px;
+        flex: 1;
+    }
+
+    .support-contact-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 20px;
+    }
+
+    .support-contact-left h4 {
+        font-size: 15px;
+    }
+
+    .support-contact-left span {
+        margin-top: 4px;
+        font-size: 13px;
+    }
+
+    .support-contact-item p {
+        font-size: 12px;
+        text-align: right;
+        white-space: nowrap;
+    }
+
+    .support-message-btn {
+        height: 50px;
+        margin-top: 16px;
+        font-size: 15px;
+        border-radius: 14px;
+    }
+
+    /* =========================
+     GUIDES
+  ========================= */
+    .support-guide-list {
+        margin-top: 16px;
+        gap: 10px;
+    }
+
+    .support-guide-item {
+        min-height: 56px;
+        padding: 0 14px;
+        font-size: 14px;
+        border-radius: 14px;
+    }
+
+    .support-guide-left {
+        gap: 10px;
+    }
+
+    .support-guide-left svg {
+        font-size: 16px;
+        flex-shrink: 0;
+    }
+
+    .support-guide-left span {
+        line-height: 1.4;
+    }
+
+    /* =========================
+     SOCIAL
+  ========================= */
+    .support-social-card h3 {
+        font-size: 20px;
+    }
+
+    .support-social-icons {
+        margin-top: 16px;
+        gap: 10px;
+    }
+
+    .support-social-icons a {
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .support-help-page {
+        padding: 24px 0 36px;
+    }
+
+    .support-help-container {
+        width: 94%;
+        max-width: 980px;
+    }
+
+    /* =========================
+     BREADCRUMB
+  ========================= */
+    .support-help-breadcrumb {
+        gap: 8px;
+        font-size: 13px;
+        margin-bottom: 16px;
+    }
+
+    /* =========================
+     HERO
+  ========================= */
+    .support-help-hero {
+        grid-template-columns: 1.15fr 0.85fr;
+        /* Bitta qator */
+        gap: 24px;
+        align-items: center;
+    }
+
+    .support-help-hero-left {
+        order: unset;
+        min-width: 0;
+    }
+
+    .support-help-hero-right {
+        order: unset;
+        justify-content: flex-end;
+    }
+
+    .support-help-hero-left h1 {
+        max-width: 100%;
+        font-size: 36px;
+        line-height: 1.15;
+    }
+
+    .support-help-hero-left p {
+        max-width: 100%;
+        margin-top: 14px;
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .support-help-search {
+        max-width: 100%;
+        height: 56px;
+        margin-top: 22px;
+        padding: 0 18px;
+        border-radius: 16px;
+    }
+
+    .support-help-search-icon {
+        font-size: 20px;
+    }
+
+    .support-help-search input {
+        font-size: 15px;
+    }
+
+    .support-hero-illustration {
+        width: 320px;
+        height: 220px;
+    }
+
+    .support-hero-circle {
+        width: 240px;
+        height: 160px;
+        right: 20px;
+        top: 8px;
+    }
+
+    .support-hero-bubble {
+        width: 82px;
+        height: 82px;
+        top: 8px;
+        left: 18px;
+        font-size: 42px;
+    }
+
+    .support-hero-headset {
+        top: 22px;
+        left: 120px;
+        width: 102px;
+        height: 126px;
+        border-width: 7px;
+    }
+
+    .support-hero-headset::before,
+    .support-hero-headset::after {
+        top: 44px;
+        width: 30px;
+        height: 58px;
+    }
+
+    .support-hero-headset::before {
+        left: -16px;
+    }
+
+    .support-hero-headset::after {
+        right: -16px;
+    }
+
+    .support-hero-pill-bottle {
+        width: 78px;
+        height: 112px;
+        right: 0;
+        top: 38px;
+        border-radius: 18px;
+    }
+
+    .support-hero-pill-bottle::before {
+        width: 50px;
+        height: 20px;
+        left: 14px;
+        top: -10px;
+    }
+
+    .support-hero-pill-bottle::after {
+        top: 30px;
+        font-size: 46px;
+    }
+
+    .support-hero-cross {
+        left: 82px;
+        bottom: 24px;
+        width: 30px;
+        height: 76px;
+        border-radius: 10px;
+    }
+
+    .support-hero-cross::before {
+        top: 23px;
+        left: -23px;
+        width: 76px;
+        height: 30px;
+        border-radius: 10px;
+    }
+
+    .support-hero-pills {
+        right: 12px;
+        bottom: 12px;
+        gap: 8px;
+    }
+
+    .support-hero-pills span {
+        width: 26px;
+        height: 12px;
+    }
+
+    .hero-pills span:last-child {
+        width: 16px;
+        height: 16px;
+    }
+
+    /* =========================
+     SECTION TOP
+  ========================= */
+    .support-help-section {
+        margin-top: 24px;
+    }
+
+    .support-section-top {
+        margin-bottom: 16px;
+        gap: 12px;
+    }
+
+    .support-section-top h2 {
+        font-size: 24px;
+    }
+
+    .support-section-link,
+    .support-card-link {
+        font-size: 14px;
+        gap: 6px;
+    }
+
+    /* =========================
+     QUICK HELP
+  ========================= */
+    .support-quick-help-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .support-quick-card {
+        padding: 20px 16px;
+        border-radius: 20px;
+    }
+
+    .support-quick-card-icon {
+        width: 62px;
+        height: 62px;
+        margin-bottom: 14px;
+        font-size: 28px;
+    }
+
+    .support-quick-card h3 {
+        font-size: 18px;
+        line-height: 1.35;
+    }
+
+    .support-quick-card p {
+        margin-top: 10px;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    /* =========================
+     BOTTOM GRID
+  ========================= */
+    .support-help-bottom-grid {
+        margin-top: 16px;
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .support-right-side-column {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+
+    .support-help-card {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .support-help-card h3 {
+        font-size: 22px;
+        line-height: 1.3;
+    }
+
+    /* FAQ */
+    .support-faq-list {
+        margin-top: 16px;
+        gap: 10px;
+    }
+
+    .support-faq-item {
+        min-height: 58px;
+        padding: 0 14px;
+        border-radius: 14px;
+        font-size: 14px;
+        gap: 12px;
+    }
+
+    .support-faq-item span {
+        line-height: 1.45;
+    }
+
+    .support-faq-card .card-link {
+        margin-top: 16px;
+    }
+
+    /* CONTACT */
+    .support-contact-subtitle {
+        margin-top: 10px;
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    .support-contact-list {
+        margin-top: 18px;
+        gap: 12px;
+    }
+
+    .support-contact-item {
+        padding: 16px;
+        border-radius: 16px;
+        gap: 14px;
+    }
+
+    .support-contact-left {
+        flex: 1;
+        gap: 12px;
+    }
+
+    .support-contact-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 20px;
+    }
+
+    .support-contact-left h4 {
+        font-size: 15px;
+    }
+
+    .contact-left span {
+        margin-top: 4px;
+        font-size: 13px;
+    }
+
+    .support-contact-item p {
+        font-size: 12px;
+        white-space: nowrap;
+        text-align: right;
+    }
+
+    .support-message-btn {
+        height: 52px;
+        border-radius: 14px;
+        margin-top: 16px;
+        font-size: 15px;
+    }
+
+    /* GUIDE */
+    .support-guide-list {
+        margin-top: 16px;
+        gap: 10px;
+    }
+
+    .support-guide-item {
+        min-height: 56px;
+        padding: 0 14px;
+        border-radius: 14px;
+        font-size: 14px;
+        gap: 12px;
+    }
+
+    .support-guide-left {
+        gap: 10px;
+    }
+
+    .support-guide-left svg {
+        font-size: 16px;
+        flex-shrink: 0;
+    }
+
+    .support-guide-left span {
+        line-height: 1.45;
+    }
+
+    .support-guide-card .support-card-link {
+        margin-top: 16px;
+    }
+
+    /* SOCIAL */
+    .support-social-card h3 {
+        font-size: 20px;
+    }
+
+    .support-social-icons {
+        margin-top: 16px;
+        gap: 10px;
+    }
+
+    .support-social-icons a {
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .support-help-page {
+        padding: 20px 0 32px;
+    }
+
+    .support-help-container {
+        width: 94%;
+    }
+
+    /* =========================
+     BREADCRUMB
+  ========================= */
+    .support-help-breadcrumb {
+        font-size: 13px;
+        gap: 8px;
+        margin-bottom: 14px;
+        flex-wrap: wrap;
+    }
+
+    /* =========================
+     HERO
+  ========================= */
+    .support-help-hero {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        align-items: center;
+    }
+
+    .support-help-hero-left {
+        width: 100%;
+    }
+
+    .support-help-hero-left h1 {
+        font-size: 34px;
+        line-height: 1.18;
+        max-width: 100%;
+    }
+
+    .support-help-hero-left p {
+        margin-top: 12px;
+        max-width: 100%;
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .support-help-search {
+        margin-top: 20px;
+        max-width: 100%;
+        height: 56px;
+        padding: 0 16px;
+        border-radius: 16px;
+    }
+
+    .support-help-search-icon {
+        font-size: 18px;
+    }
+
+    .support-help-search input {
+        font-size: 14px;
+    }
+
+    .support-help-hero-right {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .support-hero-illustration {
+        width: 340px;
+        height: 230px;
+    }
+
+    .support-hero-circle {
+        width: 250px;
+        height: 165px;
+        right: 18px;
+        top: 8px;
+    }
+
+    .support-hero-bubble {
+        width: 84px;
+        height: 84px;
+        top: 8px;
+        left: 18px;
+        font-size: 42px;
+    }
+
+    .support-hero-headset {
+        top: 22px;
+        left: 128px;
+        width: 104px;
+        height: 128px;
+        border-width: 7px;
+    }
+
+    .support-hero-headset::before,
+    .support-hero-headset::after {
+        top: 44px;
+        width: 30px;
+        height: 58px;
+    }
+
+    .support-hero-headset::before {
+        left: -16px;
+    }
+
+    .support-hero-headset::after {
+        right: -16px;
+    }
+
+    .support-hero-pill-bottle {
+        width: 76px;
+        height: 110px;
+        top: 40px;
+        right: 0;
+        border-radius: 18px;
+    }
+
+    .support-hero-pill-bottle::before {
+        width: 48px;
+        height: 18px;
+        top: -10px;
+        left: 14px;
+    }
+
+    .support-hero-pill-bottle::after {
+        top: 30px;
+        font-size: 44px;
+    }
+
+    .support-hero-cross {
+        left: 84px;
+        bottom: 24px;
+        width: 28px;
+        height: 74px;
+        border-radius: 10px;
+    }
+
+    .support-hero-cross::before {
+        top: 23px;
+        left: -23px;
+        width: 74px;
+        height: 28px;
+        border-radius: 10px;
+    }
+
+    .support-hero-pills {
+        right: 10px;
+        bottom: 10px;
+        gap: 8px;
+    }
+
+    .support-hero-pills span {
+        width: 24px;
+        height: 12px;
+    }
+
+    .support-hero-pills span:last-child {
+        width: 16px;
+        height: 16px;
+    }
+
+    /* =========================
+     SECTION TOP
+  ========================= */
+    .support-help-section {
+        margin-top: 24px;
+    }
+
+    .support-section-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 16px;
+        flex-wrap: wrap;
+    }
+
+    .support-section-top h2 {
+        font-size: 26px;
+    }
+
+    .support-section-link,
+    .support-card-link {
+        font-size: 14px;
+        gap: 6px;
+    }
+
+    /* =========================
+     QUICK HELP
+  ========================= */
+    .support-quick-help-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .support-quick-card {
+        padding: 20px 16px;
+        border-radius: 18px;
+        text-align: left;
+    }
+
+    .support-quick-card-icon {
+        width: 60px;
+        height: 60px;
+        margin: 0 0 14px 0;
+        font-size: 26px;
+    }
+
+    .support-quick-card h3 {
+        font-size: 17px;
+        line-height: 1.35;
+    }
+
+    .support-quick-card p {
+        margin-top: 8px;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    /* =========================
+     BOTTOM GRID
+  ========================= */
+    .support-help-bottom-grid {
+        margin-top: 18px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        align-items: start;
+    }
+
+    .support-right-side-column {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .support-help-card {
+        width: 100%;
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .support-help-card h3 {
+        font-size: 22px;
+        line-height: 1.3;
+    }
+
+    /* =========================
+     FAQ
+  ========================= */
+    .support-faq-card,
+    .support-contact-card,
+    .support-guide-card,
+    .support-social-card {
+        width: 100%;
+    }
+
+    .support-faq-list {
+        margin-top: 16px;
+        gap: 10px;
+    }
+
+    .support-faq-item {
+        min-height: 56px;
+        padding: 14px 16px;
+        border-radius: 14px;
+        font-size: 14px;
+        line-height: 1.45;
+        gap: 12px;
+        align-items: center;
+    }
+
+    .support-faq-item span {
+        display: block;
+        width: 100%;
+        line-height: 1.45;
+    }
+
+    .support-faq-card .support-card-link {
+        margin-top: 16px;
+    }
+
+    /* =========================
+     CONTACT
+  ========================= */
+    .support-contact-subtitle {
+        margin-top: 10px;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .support-contact-list {
+        margin-top: 16px;
+        gap: 12px;
+    }
+
+    .support-contact-item {
+        padding: 16px;
+        border-radius: 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .support-contact-left {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .support-contact-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 20px;
+    }
+
+    .support-contact-left h4 {
+        font-size: 15px;
+    }
+
+    .support-contact-left span {
+        margin-top: 4px;
+        font-size: 13px;
+        line-height: 1.5;
+        word-break: break-word;
+    }
+
+    .support-contact-item p {
+        font-size: 13px;
+        white-space: normal;
+        text-align: left;
+    }
+
+    .support-message-btn {
+        height: 52px;
+        border-radius: 14px;
+        margin-top: 16px;
+        font-size: 15px;
+    }
+
+    /* =========================
+     GUIDE
+  ========================= */
+    .support-guide-list {
+        margin-top: 16px;
+        gap: 10px;
+    }
+
+    .support-guide-item {
+        min-height: 56px;
+        padding: 14px 16px;
+        border-radius: 14px;
+        font-size: 14px;
+        gap: 12px;
+        align-items: center;
+    }
+
+    .support-guide-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .support-guide-left svg {
+        font-size: 16px;
+        flex-shrink: 0;
+    }
+
+    .support-guide-left span {
+        line-height: 1.45;
+    }
+
+    .support-guide-card .card-link {
+        margin-top: 16px;
+    }
+
+    /* =========================
+     SOCIAL
+  ========================= */
+    .support-social-card h3 {
+        font-size: 20px;
+    }
+
+    .support-social-icons {
+        margin-top: 16px;
+        gap: 10px;
+    }
+
+    .support-social-icons a {
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 425px) {
+    .support-help-page {
+        padding: 16px 0 26px;
+    }
+
+    .support-help-container {
+        width: 92%;
+    }
+
+    /* =========================
+     BREADCRUMB
+  ========================= */
+    .support-help-breadcrumb {
+        gap: 6px;
+        font-size: 12px;
+        margin-bottom: 12px;
+        flex-wrap: wrap;
+    }
+
+    .support-help-breadcrumb svg {
+        font-size: 12px;
+    }
+
+    /* =========================
+     HERO
+  ========================= */
+    .support-help-hero {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .support-help-hero-left h1 {
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    .support-help-hero-left p {
+        margin-top: 10px;
+        font-size: 13px;
+        line-height: 1.65;
+    }
+
+    .support-help-search {
+        margin-top: 16px;
+        height: 50px;
+        padding: 0 14px;
+        border-radius: 14px;
+    }
+
+    .support-help-search-icon {
+        font-size: 16px;
+    }
+
+    .support-help-search input {
+        font-size: 13px;
+    }
+
+    .support-help-hero-right {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .support-hero-illustration {
+        width: 250px;
+        height: 170px;
+    }
+
+    .support-hero-circle {
+        width: 180px;
+        height: 120px;
+        right: 10px;
+        top: 8px;
+    }
+
+    .support-hero-bubble {
+        width: 64px;
+        height: 64px;
+        top: 6px;
+        left: 8px;
+        font-size: 30px;
+    }
+
+    .support-hero-headset {
+        top: 18px;
+        left: 88px;
+        width: 76px;
+        height: 94px;
+        border-width: 5px;
+    }
+
+    .support-hero-headset::before,
+    .support-hero-headset::after {
+        top: 32px;
+        width: 22px;
+        height: 42px;
+    }
+
+    .support-hero-headset::before {
+        left: -12px;
+    }
+
+    .support-hero-headset::after {
+        right: -12px;
+    }
+
+    .support-hero-pill-bottle {
+        width: 56px;
+        height: 82px;
+        top: 28px;
+        right: 0;
+        border-radius: 14px;
+    }
+
+    .support-hero-pill-bottle::before {
+        width: 34px;
+        height: 14px;
+        top: -8px;
+        left: 11px;
+    }
+
+    .support-hero-pill-bottle::after {
+        top: 24px;
+        font-size: 32px;
+    }
+
+    .support-hero-cross {
+        left: 56px;
+        bottom: 18px;
+        width: 20px;
+        height: 52px;
+        border-radius: 8px;
+    }
+
+    .support-hero-cross::before {
+        top: 16px;
+        left: -16px;
+        width: 52px;
+        height: 20px;
+        border-radius: 8px;
+    }
+
+    .support-hero-pills {
+        right: 8px;
+        bottom: 8px;
+        gap: 6px;
+    }
+
+    .support-hero-pills span {
+        width: 18px;
+        height: 9px;
+    }
+
+    .support-hero-pills span:last-child {
+        width: 12px;
+        height: 12px;
+    }
+
+    /* =========================
+     SECTION TOP
+  ========================= */
+    .support-help-section {
+        margin-top: 20px;
+    }
+
+    .support-section-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        margin-bottom: 14px;
+    }
+
+    .support-section-top h2 {
+        font-size: 22px;
+    }
+
+    .support-section-link,
+    .support-card-link {
+        font-size: 13px;
+        gap: 6px;
+    }
+
+    /* =========================
+     QUICK HELP
+  ========================= */
+    .support-quick-help-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .support-quick-card {
+        padding: 16px 14px;
+        border-radius: 16px;
+        text-align: left;
+    }
+
+    .support-quick-card-icon {
+        width: 52px;
+        height: 52px;
+        margin: 0 0 12px 0;
+        font-size: 22px;
+    }
+
+    .support-quick-card h3 {
+        font-size: 15px;
+        line-height: 1.35;
+    }
+
+    .support-quick-card p {
+        margin-top: 8px;
+        font-size: 12px;
+        line-height: 1.55;
+    }
+
+    /* =========================
+     BOTTOM GRID
+  ========================= */
+    .support-help-bottom-grid {
+        margin-top: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .support-right-side-column {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .support-help-card,
+    .support-faq-card,
+    .support-contact-card,
+    .support-guide-card,
+    .support-social-card {
+        width: 100%;
+        padding: 16px;
+        border-radius: 16px;
+    }
+
+    .support-help-card h3 {
+        font-size: 20px;
+        line-height: 1.3;
+    }
+
+    /* =========================
+     FAQ
+  ========================= */
+    .support-faq-list {
+        margin-top: 14px;
+        gap: 10px;
+    }
+
+    .support-faq-item {
+        min-height: 52px;
+        padding: 12px 14px;
+        border-radius: 12px;
+        font-size: 13px;
+        line-height: 1.45;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .support-faq-item span {
+        display: block;
+        width: 100%;
+        line-height: 1.45;
+    }
+
+    .support-faq-item svg {
+        margin-top: 2px;
+        flex-shrink: 0;
+    }
+
+    .support-faq-card .support-card-link {
+        margin-top: 14px;
+    }
+
+    /* =========================
+     CONTACT
+  ========================= */
+    .support-contact-subtitle {
+        margin-top: 10px;
+        font-size: 13px;
+        line-height: 1.65;
+    }
+
+    .support-contact-list {
+        margin-top: 14px;
+        gap: 10px;
+    }
+
+    .support-contact-item {
+        padding: 14px;
+        border-radius: 14px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .support-contact-left {
+        width: 100%;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .support-contact-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
+
+    .support-contact-left h4 {
+        font-size: 14px;
+    }
+
+    .support-contact-left span {
+        margin-top: 4px;
+        font-size: 12px;
+        line-height: 1.45;
+        word-break: break-word;
+    }
+
+    .support-contact-item p {
+        font-size: 12px;
+        white-space: normal;
+        text-align: left;
+        line-height: 1.45;
+    }
+
+    .support-message-btn {
+        height: 48px;
+        border-radius: 12px;
+        margin-top: 14px;
+        font-size: 14px;
+    }
+
+    /* =========================
+     GUIDE
+  ========================= */
+    .support-guide-list {
+        margin-top: 14px;
+        gap: 10px;
+    }
+
+    .support-guide-item {
+        min-height: 52px;
+        padding: 12px 14px;
+        border-radius: 12px;
+        font-size: 13px;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .support-guide-left {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .support-guide-left svg {
+        font-size: 15px;
+        margin-top: 2px;
+        flex-shrink: 0;
+    }
+
+    .support-guide-left span {
+        line-height: 1.45;
+    }
+
+    .support-guide-card .card-link {
+        margin-top: 14px;
+    }
+
+    /* =========================
+     SOCIAL
+  ========================= */
+    .support-social-card h3 {
+        font-size: 18px;
+    }
+
+    .support-social-icons {
+        margin-top: 14px;
+        gap: 8px;
+    }
+
+    .support-social-icons a {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 320px) {
+    .support-help-page {
+        padding: 14px 0 24px;
+    }
+
+    .support-help-container {
+        width: 92%;
+    }
+
+    /* =========================
+     BREADCRUMB
+  ========================= */
+    .support-help-breadcrumb {
+        gap: 5px;
+        font-size: 11px;
+        margin-bottom: 10px;
+        flex-wrap: wrap;
+    }
+
+    .support-help-breadcrumb svg {
+        font-size: 11px;
+    }
+
+    /* =========================
+     HERO
+  ========================= */
+    .support-help-hero {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .support-help-hero-left h1 {
+        font-size: 24px;
+        line-height: 1.22;
+    }
+
+    .support-help-hero-left p {
+        margin-top: 8px;
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .support-help-search {
+        margin-top: 14px;
+        height: 46px;
+        padding: 0 12px;
+        border-radius: 12px;
+        gap: 10px;
+    }
+
+    .support-help-search-icon {
+        font-size: 15px;
+    }
+
+    .support-help-search input {
+        font-size: 12px;
+    }
+
+    .support-help-hero-right {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .support-hero-illustration {
+        width: 210px;
+        height: 145px;
+    }
+
+    .support-hero-circle {
+        width: 150px;
+        height: 100px;
+        right: 8px;
+        top: 8px;
+    }
+
+    .support-hero-bubble {
+        width: 52px;
+        height: 52px;
+        top: 6px;
+        left: 6px;
+        font-size: 24px;
+    }
+
+    .support-hero-headset {
+        top: 16px;
+        left: 72px;
+        width: 64px;
+        height: 78px;
+        border-width: 4px;
+    }
+
+    .support-hero-headset::before,
+    .support-hero-headset::after {
+        top: 27px;
+        width: 18px;
+        height: 34px;
+    }
+
+    .support-hero-headset::before {
+        left: -10px;
+    }
+
+    .support-hero-headset::after {
+        right: -10px;
+    }
+
+    .support-hero-pill-bottle {
+        width: 46px;
+        height: 68px;
+        top: 24px;
+        right: 0;
+        border-radius: 12px;
+    }
+
+    .support-hero-pill-bottle::before {
+        width: 28px;
+        height: 12px;
+        top: -7px;
+        left: 9px;
+    }
+
+    .support-hero-pill-bottle::after {
+        top: 18px;
+        font-size: 26px;
+    }
+
+    .support-hero-cross {
+        left: 46px;
+        bottom: 14px;
+        width: 16px;
+        height: 42px;
+        border-radius: 6px;
+    }
+
+    .support-hero-cross::before {
+        top: 13px;
+        left: -13px;
+        width: 42px;
+        height: 16px;
+        border-radius: 6px;
+    }
+
+    .support-hero-pills {
+        right: 6px;
+        bottom: 6px;
+        gap: 5px;
+    }
+
+    .support-hero-pills span {
+        width: 14px;
+        height: 7px;
+    }
+
+    .support-hero-pills span:last-child {
+        width: 10px;
+        height: 10px;
+    }
+
+    /* =========================
+     SECTION TOP
+  ========================= */
+    .support-help-section {
+        margin-top: 18px;
+    }
+
+    .support-section-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        margin-bottom: 12px;
+    }
+
+    .support-section-top h2 {
+        font-size: 18px;
+    }
+
+    .support-section-link,
+    .support-card-link {
+        font-size: 12px;
+        gap: 5px;
+    }
+
+    /* =========================
+     QUICK HELP
+  ========================= */
+    .quick-help-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .support-quick-card {
+        padding: 14px 12px;
+        border-radius: 14px;
+        text-align: left;
+    }
+
+    .support-quick-card-icon {
+        width: 46px;
+        height: 46px;
+        margin: 0 0 10px 0;
+        font-size: 18px;
+    }
+
+    .support-quick-card h3 {
+        font-size: 14px;
+        line-height: 1.35;
+    }
+
+    .support-quick-card p {
+        margin-top: 6px;
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    /* =========================
+     BOTTOM GRID
+  ========================= */
+    .support-help-bottom-grid {
+        margin-top: 14px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .support-right-side-column {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .support-help-card,
+    .support-faq-card,
+    .support-contact-card,
+    .support-guide-card,
+    .support-social-card {
+        width: 100%;
+        padding: 14px;
+        border-radius: 14px;
+    }
+
+    .support-help-card h3 {
+        font-size: 18px;
+        line-height: 1.3;
+    }
+
+    /* =========================
+     FAQ
+  ========================= */
+    .support-faq-list {
+        margin-top: 12px;
+        gap: 8px;
+    }
+
+    .support-faq-item {
+        min-height: 48px;
+        padding: 10px 12px;
+        border-radius: 10px;
+        font-size: 12px;
+        line-height: 1.4;
+        gap: 8px;
+        align-items: flex-start;
+    }
+
+    .support-faq-item span {
+        display: block;
+        width: 100%;
+        line-height: 1.4;
+    }
+
+    .support-faq-item svg {
+        margin-top: 2px;
+        flex-shrink: 0;
+        font-size: 13px;
+    }
+
+    .support-faq-card .support-card-link {
+        margin-top: 12px;
+    }
+
+    /* =========================
+     CONTACT
+  ========================= */
+    .support-contact-subtitle {
+        margin-top: 8px;
+        font-size: 12px;
+        line-height: 1.55;
+    }
+
+    .support-contact-list {
+        margin-top: 12px;
+        gap: 8px;
+    }
+
+    .support-contact-item {
+        padding: 12px;
+        border-radius: 12px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .support-contact-left {
+        width: 100%;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .support-contact-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+    }
+
+    .support-contact-left h4 {
+        font-size: 13px;
+    }
+
+    .support-ontact-left span {
+        margin-top: 3px;
+        font-size: 11px;
+        line-height: 1.4;
+        word-break: break-word;
+    }
+
+    .support-contact-item p {
+        font-size: 11px;
+        white-space: normal;
+        text-align: left;
+        line-height: 1.4;
+    }
+
+    .support-message-btn {
+        height: 44px;
+        border-radius: 10px;
+        margin-top: 12px;
+        font-size: 13px;
+    }
+
+    /* =========================
+     GUIDE
+  ========================= */
+    .support-guide-list {
+        margin-top: 12px;
+        gap: 8px;
+    }
+
+    .support-guide-item {
+        min-height: 48px;
+        padding: 10px 12px;
+        border-radius: 10px;
+        font-size: 12px;
+        gap: 8px;
+        align-items: flex-start;
+    }
+
+    .support-guide-left {
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .support-guide-left svg {
+        font-size: 13px;
+        margin-top: 2px;
+        flex-shrink: 0;
+    }
+
+    .support-guide-left span {
+        line-height: 1.4;
+    }
+
+    .support-guide-card .card-link {
+        margin-top: 12px;
+    }
+
+    /* =========================
+     SOCIAL
+  ========================= */
+    .support-social-card h3 {
+        font-size: 16px;
+    }
+
+    .support-social-icons {
+        margin-top: 12px;
+        gap: 8px;
+    }
+
+    .support-social-icons a {
+        width: 34px;
+        height: 34px;
+        font-size: 14px;
+    }
+}

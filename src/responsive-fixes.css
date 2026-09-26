@@ -1,0 +1,871 @@
+
+/* =========================================================
+   ARZONFARM - Responsive Stability Fixes
+   Keeps the existing visual design and only prevents
+   horizontal overflow / squeezed layouts on small screens.
+   ========================================================= */
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  max-width: 100%;
+}
+
+/* ---------- Shared text safety ---------- */
+.pharmacy-info,
+.pharmacy-left,
+.pharmacy-right,
+.pharmacy-item-left,
+.delivery-text,
+.help-left,
+.support-contact-left,
+.support-guide-left,
+.promotion-content,
+.cart-item > div,
+.profile-card,
+.auth-card {
+  min-width: 0;
+}
+
+.pharmacy-address span,
+.pharmacy-name-row h3,
+.support-contact-left span,
+.support-guide-left span,
+.promotion-meta span,
+.cart-item p {
+  overflow-wrap: anywhere;
+}
+
+/* =========================================================
+   TABLET / SMALL LAPTOP
+   ========================================================= */
+@media (max-width: 1024px) {
+  /* Home */
+  .con2 {
+    width: min(95%, 980px) !important;
+    min-width: 0;
+  }
+
+  .main {
+    min-width: 0;
+  }
+
+  .header-section,
+  .header-section-img {
+    min-width: 0;
+  }
+
+  .pages,
+  .pages-2,
+  .main-page,
+  .footer-top {
+    min-width: 0;
+  }
+
+  /* Drugs */
+  .search-results-container {
+    min-width: 0;
+    width: 95%;
+  }
+
+  .search-content {
+    min-width: 0;
+  }
+
+  .pharmacy-card,
+  .pharmacy-left,
+  .pharmacy-info,
+  .pharmacy-right {
+    min-width: 0;
+  }
+
+  /* Pharmacy */
+  .pharmacies-container {
+    min-width: 0;
+  }
+
+  .pharmacies-topbar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .topbar-search {
+    min-width: 0;
+  }
+
+  .pharmacies-content,
+  .pharmacies-bottom {
+    min-width: 0;
+  }
+
+  .pharmacy-item {
+    min-width: 0;
+  }
+
+  /* Help */
+  .support-help-container,
+  .support-help-hero,
+  .support-help-section,
+  .support-help-bottom-grid {
+    min-width: 0;
+  }
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+@media (max-width: 768px) {
+  /* ---------- Global ---------- */
+  body {
+    overflow-x: hidden;
+  }
+
+  /* ---------- Navbar ---------- */
+  .container {
+    min-width: 0;
+  }
+
+  .navbar {
+    min-width: 0;
+  }
+
+  .logo,
+  .dropdown-wrapper,
+  .hamburger {
+    min-width: 0;
+  }
+
+  .logo-title {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* ---------- Home ---------- */
+  .main {
+    width: 100%;
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+  }
+
+  .header-section {
+    width: 100%;
+  }
+
+  .header-section h1,
+  .header-section p {
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .header-section-img {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .header-section-img img {
+    max-width: min(280px, 80vw);
+    height: auto;
+  }
+
+  .value {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .value-x1 {
+    min-width: 0;
+  }
+
+  .value-x1 input {
+    min-width: 0;
+  }
+
+  .pages,
+  .pages-2 {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .pages-first,
+  .pages-second,
+  .pages-therd,
+  .pages-fourth,
+  .page-one,
+  .page-two,
+  .page-there,
+  .page-four {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .main-page {
+    grid-template-columns: 1fr;
+    width: 100%;
+    height: auto;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    width: 100%;
+    height: auto;
+  }
+
+  /* ---------- Drugs ---------- */
+  .search-results-page {
+    width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+  }
+
+  .search-results-container {
+    width: 94%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .search-content {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .search-sidebar,
+  .search-results {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .pharmacy-card {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .pharmacy-top h3 {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .pharmacy-meta {
+    min-width: 0;
+  }
+
+  .price-row h3 {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    white-space: normal;
+  }
+
+  .action-buttons {
+    min-width: 0;
+  }
+
+  /* ---------- Pharmacy ---------- */
+  .pharmacies-page {
+    overflow-x: hidden;
+  }
+
+  .pharmacies-container {
+    width: 94%;
+    max-width: 100%;
+  }
+
+  .pharmacies-heading h1 {
+    font-size: clamp(30px, 8vw, 44px);
+  }
+
+  .pharmacies-heading p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .pharmacies-topbar {
+    grid-template-columns: 1fr;
+  }
+
+  .pharmacies-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .toolbar-sort {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .pharmacies-content,
+  .pharmacies-bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .pharmacy-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .pharmacy-item-left {
+    width: 100%;
+    min-width: 0;
+    align-items: flex-start;
+  }
+
+  .pharmacy-image {
+    width: 92px;
+    height: 72px;
+  }
+
+  .pharmacy-image-1 img,
+  .pharmacy-image-2 img,
+  .pharmacy-image-3 img,
+  .pharmacy-image-4 img,
+  .pharmacy-image-5 img {
+    width: 92px;
+    height: 70px;
+    object-fit: cover;
+  }
+
+  .pharmacy-item-right {
+    width: 100%;
+    align-items: stretch;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .pharmacy-item-right button {
+    width: auto;
+    min-width: 116px;
+  }
+
+  .map-card {
+    min-height: 360px;
+  }
+
+  .delivery-card,
+  .help-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .delivery-left,
+  .help-left {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .delivery-card button,
+  .help-card button {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .stats-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* ---------- Help ---------- */
+  .support-help-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .support-help-hero-left,
+  .support-help-hero-right {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .support-help-hero-right {
+    min-height: 300px;
+  }
+
+  .support-help-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .support-right-side-column {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .support-quick-help-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* ---------- Promotions ---------- */
+  .promotions-container {
+    min-width: 0;
+  }
+
+  .promotions-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .promotion-hero-icon {
+    display: none;
+  }
+
+  .promotion-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .promotion-card,
+  .promotion-content {
+    min-width: 0;
+  }
+
+  .promotion-meta {
+    flex-wrap: wrap;
+  }
+
+  .promotion-meta span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  /* ---------- Cart / Profile / Auth ---------- */
+  .cart-page,
+  .profile-page,
+  .auth-page {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .cart-card,
+  .profile-card,
+  .auth-card {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .cart-item {
+    min-width: 0;
+  }
+}
+
+/* =========================================================
+   VERY SMALL PHONES
+   ========================================================= */
+@media (max-width: 425px) {
+  .main {
+    gap: 18px;
+  }
+
+  .header-section h1 {
+    font-size: clamp(25px, 8vw, 34px);
+    line-height: 1.25;
+  }
+
+  .header-section p {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  .pages-first,
+  .pages-second,
+  .pages-therd,
+  .pages-fourth,
+  .page-one,
+  .page-two,
+  .page-there,
+  .page-four {
+    padding: 14px;
+  }
+
+  .pharmacies-container,
+  .search-results-container {
+    width: 94%;
+  }
+
+  .pharmacy-item-left {
+    gap: 10px;
+  }
+
+  .pharmacy-image {
+    width: 78px;
+    height: 62px;
+  }
+
+  .pharmacy-image-1 img,
+  .pharmacy-image-2 img,
+  .pharmacy-image-3 img,
+  .pharmacy-image-4 img,
+  .pharmacy-image-5 img {
+    width: 78px;
+    height: 60px;
+  }
+
+  .pharmacy-name-row h3 {
+    font-size: 16px;
+  }
+
+  .pharmacy-address,
+  .pharmacy-meta {
+    font-size: 12px;
+  }
+
+  .pharmacy-item-right {
+    gap: 10px;
+  }
+
+  .pharmacy-item-right button {
+    min-width: 100px;
+  }
+
+  .map-card {
+    min-height: 280px;
+  }
+
+  .stats-card {
+    grid-template-columns: 1fr;
+  }
+
+  .support-quick-help-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .support-help-hero-right {
+    min-height: 240px;
+  }
+
+  .cart-header a {
+    margin-top: 10px;
+  }
+
+  .cart-item {
+    flex-direction: column;
+  }
+
+  .cart-item button {
+    width: 100%;
+    height: 40px;
+  }
+
+  .auth-card {
+    padding: 24px 18px;
+  }
+}
+
+/* =========================================================
+   TINY PHONES
+   ========================================================= */
+@media (max-width: 360px) {
+  .pharmacy-item-right {
+    flex-direction: column;
+  }
+
+  .pharmacy-item-right button,
+  .status-badge {
+    width: 100%;
+    text-align: center;
+  }
+
+  .delivery-card,
+  .help-card {
+    padding: 14px;
+  }
+
+  .toolbar-tags {
+    gap: 8px;
+  }
+
+  .toolbar-tag {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+
+
+/* =========================================================
+   ARZONFARM - Navbar v2
+   Desktop stays wide; mobile uses a clean stacked layout.
+   ========================================================= */
+.navbar {
+  width: 100%;
+  min-width: 0;
+}
+
+@media (min-width: 1201px) {
+  .container {
+    width: 100%;
+    max-width: 1680px;
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .items ul {
+    gap: clamp(16px, 1.5vw, 28px);
+  }
+}
+
+@media (max-width: 1300px) and (min-width: 769px) {
+  .container {
+    width: 100%;
+    max-width: none;
+    padding: 12px 18px;
+  }
+
+  .navbar {
+    gap: 12px;
+  }
+
+  .logo img {
+    width: 64px;
+    height: 64px;
+  }
+
+  .logo-title {
+    font-size: 20px;
+  }
+
+  .menu {
+    width: 155px;
+  }
+
+  .items ul {
+    gap: 10px;
+  }
+
+  .nav-link {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+    max-width: none;
+    padding: 10px 14px 12px;
+  }
+
+  .navbar {
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "brand burger"
+      "district district"
+      "nav nav"
+      "actions actions";
+    align-items: center;
+    column-gap: 12px;
+    row-gap: 10px;
+  }
+
+  .logo {
+    grid-area: brand;
+    min-width: 0;
+    gap: 7px;
+  }
+
+  .logo img {
+    width: 52px;
+    height: 52px;
+  }
+
+  .logo-title {
+    min-width: 0;
+    max-width: 100%;
+    font-size: 19px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .hamburger {
+    grid-area: burger;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border: 1px solid rgba(0,0,0,.10);
+    border-radius: 10px;
+    background: #fff;
+    font-size: 22px;
+    line-height: 1;
+  }
+
+  .dropdown-wrapper {
+    grid-area: district;
+    width: 100%;
+    display: block;
+    min-width: 0;
+  }
+
+  .menu {
+    width: 100%;
+    height: 42px;
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  .menu p {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-align: left;
+  }
+
+  .dropdown-menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    width: 100%;
+    max-height: min(280px, 50vh);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .items {
+    grid-area: nav;
+    display: none;
+    width: 100%;
+    margin: 0;
+    padding: 8px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(0,0,0,.08);
+  }
+
+  .items.active {
+    display: block;
+  }
+
+  .items ul {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 2px;
+  }
+
+  .items ul li {
+    width: 100%;
+  }
+
+  .nav-link {
+    width: 100%;
+    min-height: 44px;
+    padding: 11px 12px 12px;
+    border-radius: 10px;
+    font-size: 15px;
+    white-space: normal;
+  }
+
+  .nav-link::after {
+    left: 12px;
+    bottom: 5px;
+    width: 0;
+  }
+
+  .nav-link:hover,
+  .nav-link.active {
+    background: #f0fdf4;
+  }
+
+  .btn-buttons {
+    grid-area: actions;
+    display: none;
+    width: 100%;
+    margin: 0;
+    gap: 10px;
+  }
+
+  .btn-buttons.active {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .btn-buttons1,
+  .btn-buttons2 {
+    width: 100%;
+    height: 44px;
+    margin: 0;
+  }
+
+  .contr {
+    width: 100%;
+  }
+}
+
+@media (max-width: 430px) {
+  .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .logo img {
+    width: 46px;
+    height: 46px;
+  }
+
+  .logo-title {
+    font-size: 17px;
+  }
+
+  .hamburger {
+    width: 40px;
+    height: 40px;
+  }
+
+  .menu {
+    height: 40px;
+  }
+
+  .btn-buttons.active {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 360px) {
+  .container {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .logo img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .logo-title {
+    font-size: 15px;
+  }
+
+  .navbar {
+    column-gap: 8px;
+    row-gap: 8px;
+  }
+}
